@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --bg-outer: #efeae1;
+  --bg-canvas: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3efe7;
+  --border-neutral: #e5dfd3;
+  --border-soft: #ece7dc;
+  --brand-forest: #1b4332;
+  --brand-forest-hover: #143527;
+  --brand-leaf: #2d6a4f;
+  --brand-mint: #e7f3ec;
+  --brand-mint-border: #b9d7c5;
+  --text-primary: #161d19;
+  --text-secondary: #4a564f;
+  --text-muted: #68756d;
+  --amber-bg: #fff9ea;
+  --amber-border: #ead28f;
+  --amber-text: #734c00;
+  --shadow-card: 0 1px 2px rgba(27, 67, 50, 0.04), 0 6px 20px rgba(27, 67, 50, 0.05);
+  --shadow-shell: 0 20px 50px rgba(27, 67, 50, 0.09), 0 2px 8px rgba(27, 67, 50, 0.04);
+}
+
+html,
+body {
+  background-color: var(--bg-outer);
+  background-image: radial-gradient(rgba(27, 67, 50, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-leaf);
+  outline-offset: 2px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes bounceDot {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  40% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  animation: bounceDot 1.2s infinite ease-in-out both;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+.elevated-card {
+  box-shadow: var(--shadow-card);
+}
+
+.app-shell {
+  box-shadow: var(--shadow-shell);
+}
+
+.header-gradient {
+  background: linear-gradient(135deg, #1b4332 0%, #245740 55%, #1d4a37 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  .animate-fade-up,
+  .typing-dot {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.chat-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #d2cbbe transparent;
+}
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background-color: #cfc7b8;
+  border-radius: 9999px;
+}

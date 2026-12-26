@@ -1,0 +1,51 @@
+{
+  "disclaimer_en": "General marketplace readiness guidance — not official or verified Recykal-specific procedures.",
+  "disclaimer_hi": "सामान्य मार्केटप्लेस तैयारी मार्गदर्शन — यह Recykal की आधिकारिक या सत्यापित प्रक्रिया नहीं है।",
+  "title_en": "How to Prepare & Sell Your Scrap",
+  "title_hi": "अपना स्क्रैप तैयार करने और बेचने के कदम",
+  "steps": [
+    {
+      "step": 1,
+      "title_en": "Segregate & prepare material",
+      "title_hi": "सामग्री को छांटें और तैयार करें",
+      "detail_en": "Separate by material type (paper, plastic polymer, metal, e-waste). Keep paper and cardboard dry; rinse plastic bottles; remove obvious non-metallic attachments where safe. Never dismantle or burn wires/e-waste.",
+      "detail_hi": "सामग्री को प्रकार के अनुसार अलग करें (कागज, प्लास्टिक, धातु, ई-कचरा)। कागज व गत्ते को सूखा रखें; प्लास्टिक बोतलें साफ करें। तारों या ई-कचरे को कभी न जलाएं या खुद न खोलें।"
+    },
+    {
+      "step": 2,
+      "title_en": "Take clear photos",
+      "title_hi": "साफ तस्वीरें लें",
+      "detail_en": "Capture 3–5 well-lit photos: one wide shot showing total volume, one close-up showing grade/cleanliness, and any bale/bundle/label details.",
+      "detail_hi": "अच्छी रोशनी में 3–5 साफ फोटो लें: पूरी मात्रा का वाइड शॉट, ग्रेड व सफाई का क्लोज-अप, और यदि बेल या बंडल हो तो उसकी फोटो।"
+    },
+    {
+      "step": 3,
+      "title_en": "Record trade name, grade & quantity",
+      "title_hi": "ट्रेड नाम, ग्रेड और मात्रा नोट करें",
+      "detail_en": "Write down the standard trade name (e.g., OCC Dry Baled, Clean Sorted PET), approximate weight in kg/tonnes (or piece count for whole e-waste units), and any moisture or contamination notes.",
+      "detail_hi": "मानक ट्रेड नाम (जैसे OCC Dry Baled, Clean Sorted PET), अनुमानित वजन (किलो/टन में या पूरे इलेक्ट्रॉनिक यूनिट के लिए पीस संख्या) और नमी या अशुद्धि की जानकारी लिखें।"
+    },
+    {
+      "step": 4,
+      "title_en": "Add city, storage & pickup location",
+      "title_hi": "शहर, स्टोरेज और पिकअप लोकेशन बताएं",
+      "detail_en": "Mention your city/pin code, whether material is stored indoors or outdoors, loading access (truck/tempo entry, floor level), and preferred pickup window.",
+      "detail_hi": "अपना शहर/पिन कोड, माल अंदर या बाहर रखा है, गाड़ी की पहुंच (टेम्पो/ट्रक, फ्लोर) और पिकअप का पसंदीदा समय जोड़ें।"
+    },
+    {
+      "step": 5,
+      "title_en": "Create a listing on a suitable B2B marketplace",
+      "title_hi": "उपयुक्त B2B मार्केटप्लेस पर लिस्टिंग बनाएं",
+      "detail_en": "Post your sorted lot on a reputable B2B scrap marketplace or contact authorized recyclers (especially CPCB/SPCB-authorized handlers for e-waste).",
+      "detail_hi": "अपने छांटे हुए माल को किसी विश्वसनीय B2B स्क्रैप मार्केटप्लेस पर लिस्ट करें या अधिकृत रीसाइक्लर से संपर्क करें (ई-कचरे के लिए CPCB/SPCB अधिकृत हैंडलर चुनें)।"
+    },
+    {
+      "step": 6,
+      "title_en": "Review quote, pickup & payment terms",
+      "title_hi": "कोटेशन, पिकअप और भुगतान शर्तें जांचें",
+      "detail_en": "Compare offers on net rate (GST, freight, loading deductions), confirm digital/weighbridge weighing, verify handover documentation, and agree on payment terms before dispatch.",
+      "detail_hi": "GST, परिवहन और लोडिंग कटौती के बाद शुद्ध भाव की तुलना करें, डिजिटल/धर्मकांटा तौल की पुष्टि करें और माल भेजने से पहले भुगतान शर्तें लिखित में तय करें।"
+    }
+  ]
+}
+

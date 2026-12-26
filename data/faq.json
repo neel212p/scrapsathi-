@@ -1,0 +1,51 @@
+[
+  {
+    "id": "pickup",
+    "question_en": "Will someone pick up my scrap from my location?",
+    "question_hi": "क्या कोई मेरी जगह से स्क्रैप लेने आएगा?",
+    "answer_en": "Pickup availability depends on the buyer, local aggregator, or marketplace partner you choose, as well as your city, material type, and lot size. ScrapSaathi provides general guidance only and cannot promise or schedule pickup on behalf of Recykal or any buyer. Always confirm pickup eligibility, weighing method, and loading charges before handover.",
+    "answer_hi": "पिकअप की सुविधा आपके द्वारा चुने गए खरीदार, स्थानीय एग्रीगेटर या मार्केटप्लेस पार्टनर, आपके शहर, सामग्री के प्रकार और मात्रा पर निर्भर करती है। ScrapSaathi केवल सामान्य मार्गदर्शन देता है और Recykal या किसी खरीदार की ओर से पिकअप की गारंटी या बुकिंग नहीं करता। सौंपने से पहले पिकअप, तौल और लोडिंग शुल्क की पुष्टि करें।",
+    "keywords": ["pickup", "pick up", "collect", "collection", "doorstep", "come", "transport", "पिकअप", "लेने", "उठाना", "गाड़ी"]
+  },
+  {
+    "id": "payment",
+    "question_en": "When and how will I get paid?",
+    "question_hi": "मुझे भुगतान कब और कैसे मिलेगा?",
+    "answer_en": "Payment timing and mode (UPI, bank transfer, NEFT/RTGS, or cash where permitted) depend entirely on the buyer or marketplace terms agreed during your deal. There is no fixed payout timeline guaranteed by ScrapSaathi. For B2B sales, agree on payment terms, GST invoice requirements (if applicable), and weighbridge/digital scale receipts in writing before releasing the material.",
+    "answer_hi": "भुगतान का समय और माध्यम (UPI, बैंक ट्रांसफर, NEFT/RTGS या नियम के अनुसार नकद) पूरी तरह खरीदार या मार्केटप्लेस की तय शर्तों पर निर्भर करता है। ScrapSaathi किसी निश्चित भुगतान समय की गारंटी नहीं देता। B2B बिक्री में माल देने से पहले भुगतान शर्तें, जीएसटी बिल (यदि लागू हो) और डिजिटल तौल रसीद की लिखित पुष्टि करें।",
+    "keywords": ["payment", "paid", "pay", "money", "upi", "bank", "cash", "when will i be paid", "timeline", "भुगतान", "पैसे", "पेमेंट", "कब मिलेगा"]
+  },
+  {
+    "id": "minimum_quantity",
+    "question_en": "Is there a minimum quantity required to sell?",
+    "question_hi": "बेचने के लिए न्यूनतम मात्रा कितनी होनी चाहिए?",
+    "answer_en": "There is no universal minimum quantity. Local doorstep collectors may accept small household lots, whereas B2B marketplaces and recycling mills usually prefer larger sorted volumes (hundreds of kilograms to tonnes) to offset transport costs. Check each buyer's or platform's exact minimum order quantity before listing.",
+    "answer_hi": "कोई एक तय न्यूनतम मात्रा नहीं है। स्थानीय कबाड़ी छोटे घरेलू लॉट भी ले सकते हैं, जबकि B2B मार्केटप्लेस और रीसाइक्लिंग मिलें परिवहन खर्च के कारण आमतौर पर बड़े व छांटे हुए लॉट (सैकड़ों किलो या टन) पसंद करती हैं। लिस्टिंग से पहले खरीदार या प्लेटफॉर्म की न्यूनतम मात्रा जरूर जांच लें।",
+    "keywords": ["minimum", "min quantity", "small quantity", "less", "how much", "moq", "न्यूनतम", "कम से कम", "कितना होना चाहिए", "थोड़ा"]
+  },
+  {
+    "id": "mixed_waste",
+    "question_en": "Can I sell mixed or unsorted scrap together?",
+    "question_hi": "क्या मैं मिला-जुला या बिना छांटा हुआ स्क्रैप एक साथ बेच सकता हूँ?",
+    "answer_en": "Mixed scrap is usually priced at the lowest-value component or rejected by specialized buyers. Segregating paper, plastics (PET, HDPE, PP, LDPE), ferrous vs. non-ferrous metals, and e-waste almost always helps you get clearer quotes and fairer weighing. Keep wet or food-soiled waste separate from dry recyclables.",
+    "answer_hi": "मिले-जुले स्क्रैप को आमतौर पर सबसे कम कीमत वाली सामग्री के भाव पर आंका जाता है या खरीदार इसे अस्वीकार कर सकते हैं। कागज, प्लास्टिक (PET, HDPE, PP, LDPE), लोहा/अन्य धातु और ई-कचरे को अलग-अलग छांटकर रखने से बेहतर और साफ भाव मिलता है। गीले या गंदे कचरे को सूखे रीसाइक्लेबल माल से अलग रखें।",
+    "keywords": ["mixed", "unsorted", "mix", "together", "segregate", "sort", "wet", "मिला", "मिक्स", "बिना छांटा", "अलग"]
+  },
+  {
+    "id": "price_guarantee",
+    "question_en": "Are these prices guaranteed live market rates?",
+    "question_hi": "क्या ये कीमतें गारंटीड लाइव मार्केट रेट हैं?",
+    "answer_en": "No. All numbers shown in ScrapSaathi are indicative sample prices compiled from public Indian scrap rate listings for this assignment — they are NOT live rates, official Recykal prices, or guaranteed offers. Final quotes vary daily by city, purity, moisture, volume, freight, and buyer inspection.",
+    "answer_hi": "नहीं। ScrapSaathi में दिखाए गए सभी भाव इस असाइनमेंट के लिए सार्वजनिक भारतीय स्क्रैप रेट लिस्टिंग से संकलित संकेतात्मक सैंपल कीमतें हैं — ये लाइव रेट, आधिकारिक Recykal भाव या गारंटीड ऑफर नहीं हैं। अंतिम भाव शहर, शुद्धता, नमी, मात्रा, परिवहन और खरीदार की जांच के अनुसार बदलता रहता है।",
+    "keywords": ["guarantee", "guaranteed", "live", "exact", "final", "fixed", "recykal rate", "गारंटी", "पक्का", "लाइव", "असली भाव"]
+  },
+  {
+    "id": "ewaste_safety",
+    "question_en": "How should I handle e-waste like circuit boards or phones safely?",
+    "question_hi": "सर्किट बोर्ड या पुराने मोबाइल जैसे ई-कचरे को सुरक्षित तरीके से कैसे संभालें?",
+    "answer_en": "Do NOT dismantle, burn, crush, puncture batteries, or use acids/heat on e-waste. Keep PCBs and devices intact, wipe personal or company data from phones/drives, and hand them over only to CPCB/SPCB-authorized e-waste recyclers or approved collection centers.",
+    "answer_hi": "ई-कचरे को खुद न खोलें, न जलाएं, न तोड़ें, बैटरी को पंचर न करें और किसी रसायन या गर्मी का इस्तेमाल न करें। पीसीबी और डिवाइस को सुरक्षित व साबुत रखें, फोन/हार्ड ड्राइव से अपना डेटा मिटा दें और इन्हें केवल CPCB/SPCB से अधिकृत ई-कचरा रीसाइक्लर को ही सौंपें।",
+    "keywords": ["ewaste", "e-waste", "battery", "pcb", "dismantle", "burn", "safe", "safety", "authorized", "ई-कचरा", "बैटरी", "सुरक्षित", "जलाना"]
+  }
+]
+
